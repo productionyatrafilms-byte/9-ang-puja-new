@@ -600,6 +600,22 @@
     transition: left var(--move), top var(--move), transform var(--move), opacity var(--fade);
 }
 
+/* The lower arm fades out before it reaches the verse pill / intro box, so it
+   never sits on top of their text. --hand-end is where the hand is fully gone. */
+.hand {
+    --hand-end: 200%;
+    --hand-fade: 14%;
+    -webkit-mask-image: linear-gradient(to bottom, #000 calc(var(--hand-end) - var(--hand-fade)), transparent var(--hand-end));
+    mask-image: linear-gradient(to bottom, #000 calc(var(--hand-end) - var(--hand-fade)), transparent var(--hand-end));
+}
+
+.stage[data-step="2"] .hand { --hand-end: 70.9%; }
+.stage[data-step="3"] .hand { --hand-end: 71.5%; }
+.stage[data-step="4"] .hand,
+.stage[data-step="5"] .hand { --hand-end: 63.6%; }
+.stage[data-step="6"] .hand,
+.stage[data-step="7"] .hand { --hand-end: 88.7%; }
+
 .hand img {
     width: 100%;
     height: auto;
