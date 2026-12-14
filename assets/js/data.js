@@ -74,7 +74,7 @@ var SITE_DATA = {
       },
       verse: {
         english:
-          "1. Toes (Anguthe) : Jal Bhari Samput Patrama, Yuglik Nar Poojant,<br>Rushabh Charan Anguthade, Dayak Bhav Jal Ant.",
+          "1. Toes (Anguthe)&nbsp; : &nbsp;Jal Bhari Samput Patrama, Yuglik Nar Poojant,<br>Rushabh Charan Anguthade, Dayak Bhav Jal Ant.",
         hindi:
           "(१) अंगूठे : जल भरी सम्पुट पत्रमां, युगलिक नर पूजंत,<br>ऋषभ चरण अंगुठडे, दायक भव जल अंत।",
         gujrati:
@@ -98,7 +98,7 @@ var SITE_DATA = {
       },
       verse: {
         english:
-          "2. Knees (Ghutne): Janu Bale Kaussagg Rahya, Vicharya Desh - Videsh,<br>Khada - Khada Keval Lahyu, Poojo Janu Naresh.",
+          "2. Knees (Ghutne)&nbsp; : &nbsp;Janu Bale Kaussagg Rahya, Vicharya Desh - Videsh,<br>Khada - Khada Keval Lahyu, Poojo Janu Naresh.",
         hindi:
           "(२) घुटने : जानु बले काउस्सग्ग रह्या, विचर्या देश - विदेश,<br>खड़ा - खड़ां केवल लह्युं, पूजो जानु नरेश।",
         gujrati:
@@ -122,7 +122,7 @@ var SITE_DATA = {
       },
       verse: {
         english:
-          "3. Forearms: Lokantik Vachne Kari, Varsya Varsidaan,<br>Karkande Prabhu Poojana, Poojo Bhavi Bahuman.",
+          "3. Forearms&nbsp; : &nbsp;Lokantik Vachne Kari, Varsya Varsidaan,<br>Karkande Prabhu Poojana, Poojo Bhavi Bahuman.",
         hindi:
           "(३) कलाई : लोकान्तिक वचने करी, वरस्या वरसीदान,<br>करकांडे प्रभु पूजना, पूजो भवि बहुमान।",
         gujrati:
@@ -146,7 +146,7 @@ var SITE_DATA = {
       },
       verse: {
         english:
-          "4. Shoulders (Kandha): Maan Gayu Doy Ansh Thi, Dekhi Virya Anant,<br>Bhuja Bale Bhav Jal Tarya, Poojo Khandh Mahant.",
+          "4. Shoulders (Kandha)&nbsp; : &nbsp;Maan Gayu Doy Ansh Thi, Dekhi Virya Anant,<br>Bhuja Bale Bhav Jal Tarya, Poojo Khandh Mahant.",
         hindi:
           "(४) कंधे : मान गयुं दोय अंशथी, देखी वीर्य अनंत,<br>भुजा बले भव जल तर्या, पूजो खंध महंत।",
         gujrati:
@@ -170,7 +170,7 @@ var SITE_DATA = {
       },
       verse: {
         english:
-          "5. Head (Shikha): Siddhshila Gun Ujali, Lokante Bhagvant,<br>Vasiya Tine Karan Bhavi! Shir Shikha Poojant.",
+          "5. Head (Shikha)&nbsp; : &nbsp;Siddhshila Gun Ujali, Lokante Bhagvant,<br>Vasiya Tine Karan Bhavi! Shir Shikha Poojant.",
         hindi:
           "(५) शिखा : सिद्धशिला गुण उजली, लोकांते भगवंत,<br>वसिया तिणे कारण भवि! शिर शिखा पूजंत।",
         gujrati:
@@ -194,7 +194,7 @@ var SITE_DATA = {
       },
       verse: {
         english:
-          "6. Forehead (Kapaal): Tirthankar Pad Punya Thi, Tribhuvan Jan Sevant,<br>Tribhuvan Tilak Sama Prabhu, Bhal Tilak Jayvant.",
+          "6. Forehead (Kapaal)&nbsp; : &nbsp;Tirthankar Pad Punya Thi, Tribhuvan Jan Sevant,<br>Tribhuvan Tilak Sama Prabhu, Bhal Tilak Jayvant.",
         hindi:
           "(६) कपाल : तीर्थंकर पद पुण्यथी, त्रिभुवन जन सेवंत,<br>त्रिभुवन तिलक समा प्रभु, भाल तिलक जयवंत।",
         gujrati:
@@ -218,7 +218,7 @@ var SITE_DATA = {
       },
       verse: {
         english:
-          "7.Throat (Kanth): Sol Prahar Prabhu Deshna, Kanthe Vivar Vartool,<br>Madhur Dhvani Surnar Sune, Tine Gale Tilak Amul.",
+          "7.Throat (Kanth)&nbsp; : &nbsp;Sol Prahar Prabhu Deshna, Kanthe Vivar Vartool,<br>Madhur Dhvani Surnar Sune, Tine Gale Tilak Amul.",
         hindi:
           "(७) कंठ : सोल प्रहर प्रभु देशना, कंठे विवर वर्तूल,<br>मधुर ध्वनि सुरनर सुणे, तिणे गले तिलक अमूल।",
         gujrati:
@@ -242,7 +242,7 @@ var SITE_DATA = {
       },
       verse: {
         english:
-          "8. Heart (Hriday): Hriday Kamal Upsham Bale, Baalya Rag Ne Rosh,<br>Him Dahe Van-Khandne, Hriday Tilak Santosh.",
+          "8. Heart (Hriday)&nbsp; : &nbsp;Hriday Kamal Upsham Bale, Baalya Rag Ne Rosh,<br>Him Dahe Van-Khandne, Hriday Tilak Santosh.",
         hindi:
           "(८) हृदय : हृदय कमल उपशम बले, बाल्या राग ने रोष,<br>हिम दहे वन - खण्डने, हृदय तिलक संतोष।",
         gujrati:
@@ -266,7 +266,7 @@ var SITE_DATA = {
       },
       verse: {
         english:
-          "9. Naval (Nabhi): Ratnatrayi Gun Ujali, Sakal Sugun Vishram,<br>Nabhi Kamal Ni Poojana, Karta Avichal Dham.",
+          "9. Naval (Nabhi)&nbsp; : &nbsp;Ratnatrayi Gun Ujali, Sakal Sugun Vishram,<br>Nabhi Kamal Ni Poojana, Karta Avichal Dham.",
         hindi:
           "(९) नाभि : रत्नत्रयी गुण उजली, सकल सुगुण विश्राम,<br>नाभि कमलनी पूजना, करतां अविचल धाम।",
         gujrati:

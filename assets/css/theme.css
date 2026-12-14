@@ -1,4 +1,12 @@
 @font-face {
+    font-family: "Baloo 2";
+    src: url("../../fonts/Baloo2-Variable.ttf") format("truetype");
+    font-weight: 400 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
     font-family: "Rubik";
     src: local("Rubik Medium"), local("Rubik-Medium"),
         url("../../fonts/Rubik-Medium.ttf") format("truetype");
@@ -111,4 +119,17 @@ body {
 
 .gujrati {
     font-family: "Noto Sans Gujarati", "Nirmala UI", sans-serif;
+}
+
+/* Every English text is Baloo 2, whatever the element's own font is. */
+
+.english {
+    font-family: "Baloo 2", "Segoe UI", Arial, sans-serif;
+}
+
+/* ...except the title pill and the start-page words, which keep their Playfair Display. */
+
+.title .english,
+.intro-word .english {
+    font-family: var(--font-display);
 }
