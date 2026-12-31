@@ -14,14 +14,9 @@ var SITE_DATA = {
   // Big intro words on the first screen
   intro: {
     nav: {
-      english: "Nav",
-      hindi: "नव",
-      gujrati: "નવ",
-    },
-    aangi: {
-      english: "AANGI",
-      hindi: "अंगी",
-      gujrati: "અંગી",
+      english: "Navangi",
+      hindi: "नवांगी",
+      gujrati: "નવાંગી",
     },
     puja: {
       english: "Puja",
@@ -32,9 +27,9 @@ var SITE_DATA = {
 
   // Title pill at the top of every statue screen
   title: {
-    english: "Nav Aangi Puja",
+    english: "Navangi Puja",
     hindi: "नवांगी पूजा",
-    gujrati: "9 અંગ  નવાંગી પૂજા",
+    gujrati: "નવાંગી પૂજા",
   },
 
   // Box shown on the first two hand steps
@@ -102,7 +97,7 @@ var SITE_DATA = {
         hindi:
           "(२) घुटने : जानु बले काउस्सग्ग रह्या, विचर्या देश - विदेश,<br>खड़ा - खड़ां केवल लह्युं, पूजो जानु नरेश।",
         gujrati:
-          "(2) ઘૂટણે : જાનુ બળે કાઉસગ્ગ રહ્યા, વિચર્યા દેશ - વિદેશ<br>ખડા - ખડા કેવલ લહ્યું, પૂજો જાનું નરેશ.",
+          "(2) ઘૂંટણે : જાનુ બળે કાઉસગ્ગ રહ્યા, વિચર્યા દેશ - વિદેશ<br>ખડા - ખડા કેવલ લહ્યું, પૂજો જાનું નરેશ.",
       },
     },
     {

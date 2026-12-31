@@ -12,9 +12,21 @@
             return;
         }
 
+        // data-line="first" | "last" shows one line of a "\n" text. A text with no
+        // "\n" (the Hindi and Gujarati intro word) goes entirely in the last line.
+        var line = el.getAttribute("data-line");
+        function pick(text) {
+            if (!line) {
+                return text;
+            }
+            var parts = text.split("\n");
+            var last = parts.pop().trim();
+            return line === "last" ? last : parts.join(" ").trim();
+        }
+
         el.innerHTML =
-            '<span class="english">' + entry.english + "</span>" +
-            '<span class="hindi">' + entry.hindi + "</span>" +
-            '<span class="gujrati">' + entry.gujrati + "</span>";
+            '<span class="english">' + pick(entry.english) + "</span>" +
+            '<span class="hindi">' + pick(entry.hindi) + "</span>" +
+            '<span class="gujrati">' + pick(entry.gujrati) + "</span>";
     });
 })();
